@@ -7,6 +7,11 @@ title: Research
 
 # Publications
 
+**Global Disc Simulations of the Magnetorotational Instability using Smoothed Particle Magnetohydrodynamics**
+Jacksen Narvaez Coral, Terrence S. Tricco, Yona B. Lapeyre
+submitted to ApJ
+[ArXiv](https://arxiv.org/abs/2611.35984v1)
+
 **The Shamrock code: I – Smoothed Particle Hydrodynamics on GPUs**
 Timothée David--Cléris, Guillaume Laibe, Yona Lapeyre
 *Monthly Notices of the Royal Astronomical Society*, 539(1), 1–33, May 2025
